@@ -1,1 +1,37 @@
-Welcome to the laritos wiki!
+
+<p align="center">
+    <img src="https://github.com/lzungri/laritos/wiki/resources/logo.png">
+</p>
+
+
+***
+
+# Main wiki page
+
+### Getting started
+For the lazy ones, you can skip this section by downloading the [[laritOS VM]], which comes with all the required packages and OS repositories preinstalled and ready to use
+1. [[Setting up a build environment]]
+1. [[Downloading the source code]]
+
+### Building and running
+1. [[Building the kernel]]
+1. [[Building userspace applications]]
+1. [[Running the OS on QEMU]]
+1. [[Running test cases on QEMU]]
+
+### Design 
+1. [[OS architecture]]
+1. [[OS images]]
+1. [[Testing framework]]
+
+### Develop
+1. [[Directory structure]]
+1. [[Quick guide to the source code]]
+1. [[Developing drivers]]
+1. [[Developing test cases]]
+
+### Debugging
+1. [[Using the Logging infrastructure]]
+1. [[Debugging the kernel]]
+1. [[Debugging the QEMU VM]]
+1. [[Debugging userspace apps]] 
