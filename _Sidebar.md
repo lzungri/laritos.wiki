@@ -1,3 +1,4 @@
+[[Home]]
 
 #### Getting started
 1. [[Setting up a build environment]]
