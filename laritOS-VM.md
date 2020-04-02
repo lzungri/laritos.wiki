@@ -19,9 +19,17 @@ pass: laritos
 
 ## Setting up your VM
 
+1. Download VM from [here](https://laritos.page.link/amTC) (md5sum: `020d22a894d07839e0b251993fc5e222`)
+
 1. Install [Virtual Box](https://www.virtualbox.org/wiki/Downloads)
 
 1. Enable the hardware virtualization features in your BIOS (VT-x for Intel processors): `laritOS VM` is a 64bits ubuntu box, virtual box requires hardware virtualization for running 64 bits OSes
+
+1. Extract file with:
+   ```
+   cd <virtualboxdir>
+   tar xvfz laritos-ubuntu-server-18.04.04.tar.gz
+   ```
 
 ## Updating repositories
 
