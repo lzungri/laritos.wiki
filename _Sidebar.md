@@ -1,26 +1,26 @@
 
-### Getting started
+#### Getting started
 1. [[Setting up a build environment]]
 1. [[Downloading the source code]]
 
-### Building and running
+#### Building and running
 1. [[Building the kernel]]
 1. [[Building userspace applications]]
 1. [[Running the OS on QEMU]]
 1. [[Running test cases on QEMU]]
 
-### Design 
+#### Design 
 1. [[OS architecture]]
 1. [[OS images]]
 1. [[Testing framework]]
 
-### Develop
+#### Develop
 1. [[Directory structure]]
 1. [[Quick guide to the source code]]
 1. [[Developing drivers]]
 1. [[Developing test cases]]
 
-### Debugging
+#### Debugging
 1. [[Using the Logging infrastructure]]
 1. [[Debugging the kernel]]
 1. [[Debugging the QEMU VM]]
