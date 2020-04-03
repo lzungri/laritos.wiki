@@ -34,6 +34,7 @@ For the lazy ones, you can skip this section by downloading the [[laritOS VM]], 
 
 ### Debugging
 1. [[Using the Logging infrastructure]]
+1. [[Using QEMU tracing framework]]
 1. [[Debugging the kernel]]
 1. [[Debugging the QEMU VM]]
 1. [[Debugging userspace apps]] 
