@@ -4,7 +4,7 @@ The log header is located at [include/log.h](https://github.com/lzungri/laritos/
 
 ## Log levels
 
-. | Log level| Description
+. | Level| Description
 -|-|-
 :boom: | fatal|Any error that causes the OS to terminate
 :exclamation: | error|Any non-fatal error
