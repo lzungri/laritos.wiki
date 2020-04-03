@@ -1,5 +1,3 @@
-# Building the kernel
-
 This section describes the steps and tools required for configuring and building the operating system.
 
 
