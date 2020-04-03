@@ -1,5 +1,3 @@
-# Kernel memory layout
-
 This page describes the way different kernel components are arranged in memory.
 
 So far, we only support the qemu arm32 board and thus we will only provide info about that platform.
