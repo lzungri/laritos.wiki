@@ -1,5 +1,3 @@
-# Directory structure
-
 Here is some information regarding the folder layout of the project.
 
 Folder|Description
