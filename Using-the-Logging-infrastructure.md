@@ -1,5 +1,3 @@
-# Using the logging infrastructure
-
 laritOS comes with a builtin logging framework supporting 7 different types of messages or log levels as they are commonly known.
 
 The log header is located at [include/log.h](https://github.com/lzungri/laritos/blob/master/include/log.h)
