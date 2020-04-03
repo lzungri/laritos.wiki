@@ -1,5 +1,3 @@
-# laritOS VM
-
 Download from [here](https://laritos.page.link/amTC) (md5sum: `020d22a894d07839e0b251993fc5e222`)
 
 ## What is this VM for?
