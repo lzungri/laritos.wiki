@@ -1,5 +1,3 @@
-## Quick guide to the source code
-
 Here is a non exhaustive list of the remarkable OS components with their links to the source code
  
 ### armv7a specific code
