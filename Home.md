@@ -22,6 +22,7 @@ For the lazy ones, you can skip this section by downloading the [[laritOS VM]], 
 ### Design 
 1. [[OS architecture]]
 1. [[OS images]]
+1. [[Kernel memory layout]]
 1. [[Testing framework]]
 
 ### Develop
