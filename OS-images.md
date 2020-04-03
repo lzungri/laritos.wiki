@@ -1,5 +1,3 @@
-# OS images
-
 This section outlines the images used by the OS and their purpose.
 
 ## Overview
