@@ -13,9 +13,11 @@
 #### Design 
 1. [[OS architecture]]
 1. [[OS images]]
+1. [[Kernel memory layout]]
 1. [[Testing framework]]
 
 #### Develop
+1. [[Kernel glossary]]
 1. [[Directory structure]]
 1. [[Quick guide to the source code]]
 1. [[Developing drivers]]
@@ -23,6 +25,7 @@
 
 #### Debugging
 1. [[Using the Logging infrastructure]]
+1. [[Using QEMU tracing framework]]
 1. [[Debugging the kernel]]
 1. [[Debugging the QEMU VM]]
 1. [[Debugging userspace apps]] 
