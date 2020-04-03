@@ -75,6 +75,13 @@ When you run the `$LARITOS/tools/qemu/launch.py` script, you'll see that one of 
 
 ***
 
+### I can't quit QEMU!
+
+Press ctrl-a then x
+
+
+***
+
 
 ### OS is booting OK, but then it fails with "`/sys/bin/shell.elf not found`"
 
