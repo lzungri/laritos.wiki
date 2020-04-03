@@ -7,6 +7,10 @@ This page describes how to setup your environment for working with the OS. So fa
 
 ## Ubuntu 18.04.04 LTS instructions
 
+<p align="center">
+<img src="https://assets.ubuntu.com/v1/048f7fde-ubuntu_black-orange_hex.jpg" width="200">
+</p>
+
 ### Installing required packages
 
 Install packages with this command:
@@ -48,6 +52,10 @@ So far, we only support `armv7a` which is an ARM 32 bits architecture for `corte
 
 
 ### Installing QEMU
+
+<p align="center">
+<img src="https://git.qemu.org/?p=qemu.git;a=blob_plain;f=pc-bios/qemu_logo.svg;hb=HEAD" width="200">
+</p>
 
 laritOS supports running on a qemu arm virtual machine, if you want to run and test the OS you must install qemu.
 There are multiple ways of installing it:
