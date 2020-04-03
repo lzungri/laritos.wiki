@@ -1,9 +1,20 @@
 # Running the OS on QEMU
 
-laritOS comes with a python [script](https://github.com/lzungri/laritos/blob/master/tools/qemu/launch.py) for launching the OS under QEMU. Here is some information about its capabilities:
-```
-$ $LARITOS/tools/qemu/launch.py -h
+laritOS comes with a python [script](https://github.com/lzungri/laritos/blob/master/tools/qemu/launch.py) for launching the OS under QEMU. 
 
+Once your OS is compiled, you can simply run the following command to start the emulation:
+   ```
+   $LARITOS/tools/qemu/launch.py
+   ```
+
+<p align="center">
+    <img src="https://github.com/lzungri/laritos/wiki/resources/run.gif" width="600">
+</p>
+
+## Launcher options
+
+To get information regarding the `launcher.py` capabilities, run `$LARITOS/tools/qemu/launch.py -h`:
+```
 usage: launch.py [-h] [-a ARCH] [-M MACHINE] [-i DATAIMG] [-d] [-D] [-l]
 
 QEMU launcher for laritOS
@@ -30,18 +41,12 @@ optional arguments:
                         resets, etc, in /tmp/qemu.log (default: False)
 ```
 
-## How to use the launcher
-
-Once your OS is compiled, you can simply run the following command to start the emulation:
-   ```
-   $LARITOS/tools/qemu/launch.py
-   ```
-
-<p align="center">
-    <img src="https://github.com/lzungri/laritos/wiki/resources/run.gif" width="600">
-</p>
 
 ## Dissecting the qemu launch command
+
+<p align="center">
+    <img src="https://media.giphy.com/media/CdG1VUd9dXr68/giphy.gif" width="200">
+</p>
 
 When you run the `$LARITOS/tools/qemu/launch.py` script, you'll see that one of the first things coming out from the script is the command line used to start the qemu vm. Let's take a closer look at the command and explain a few relavant components:
 
