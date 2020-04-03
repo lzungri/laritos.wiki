@@ -1,5 +1,3 @@
-# Building userspace applications
-
 This page outlines the steps and tools required to build and install laritOS applications.
 
 ## Toolchain build script
