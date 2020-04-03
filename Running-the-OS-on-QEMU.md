@@ -41,6 +41,31 @@ Once your OS is compiled, you can simply run the following command to start the 
     <img src="https://github.com/lzungri/laritos/wiki/resources/run.gif" width="600">
 </p>
 
+## Dissecting the qemu launch command
+
+When you run the `$LARITOS/tools/qemu/launch.py` script, you'll see that one of the first things coming out from the script is the command line used to start the qemu vm. Let's take a closer look at the command and explain a few relavant components:
+
+   ```
+   qemu-system-arm
+      -no-reboot
+      --trace events=/home/lzungri/dev/src/laritos/tools/qemu/trace_events,file=/tmp/laritos_k_zw34t 
+      -M virt -smp 4 -m 1024M -cpu cortex-a15 -nographic
+      -drive if=pflash,file=/home/lzungri/dev/src/laritos/tools/qemu/../../bin/kernel.img,format=raw,readonly
+      -drive if=pflash,file=/home/lzungri/dev/src/laritos/tools/qemu/../../bin/system.img,format=raw,readonly 
+      -drive if=sd,cache=writeback,file=/home/lzungri/dev/src/laritos/tools/qemu/../../bin/data.img,format=raw
+   ```
+
+* `no-reboot`: Tells qemu to stop virtualization once you reboot the machine (useful to exit from qemu from the guest)
+* `--trace`: Enable tracing framework, useful for debugging qemu internal flow. Very useful for debugging drivers
+* `-M virt`: Launch the arm generic virtual machine. Other options could be to emulate a real arm board such as `Versatile Express`, `Realview`, and many others
+* `-smp 4`: Virtualize 4 CPUs
+* ` -m 1024M`: Set guest RAM to 1GB
+* ` -cpu cortex-a15`: Virtualize a Cortex-A15 ARM cpu
+* `-nographic`: Launch qemu with no graphical support, the emulated serial port output is redirected to the console, and the console input to the serial port
+* `-drive if=pflash,file=/home/lzungri/dev/src/laritos/tools/qemu/../../bin/kernel.img,format=raw,readonly`: Mount the kernel onto the first virtual flash as a readonly image. See [Physical memory layout](https://github.com/lzungri/laritos/wiki/Kernel-memory-layout#physical-memory-layout) for more info regarding the qemu arm vm memory layout
+* `-drive if=pflash,file=/home/lzungri/dev/src/laritos/tools/qemu/../../bin/system.img,format=raw,readonly`: Mount the system image onto the second virtual flash as a readonly image. See [Physical memory layout](https://github.com/lzungri/laritos/wiki/Kernel-memory-layout#physical-memory-layout) for more info regarding the qemu arm vm memory layout
+* `-drive if=sd,cache=writeback,file=/home/lzungri/dev/src/laritos/tools/qemu/../../bin/data.img,format=raw`: Mount the data image onto the sdcard virtual device as a rw image. The sdcard device is part of the customized qemu version I created for laritOS, you can find the details [here](https://github.com/lzungri/qemu/blob/d152be41e3ee65d9e0ec21a624f26d53420cd136/hw/arm/virt.c#L796)
+
 ## FAQ
 
 ***
