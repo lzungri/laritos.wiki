@@ -1,5 +1,3 @@
-# Setting up a build environment
-
 This page describes how to setup your environment for working with the OS. So far, it has only been tested under `Ubuntu 18.04.04 LTS`, but you can probably establish the same environment on macOS using `xcode`, `brew`, and other tools.
 
 :information_source: If you don't want to change your host configuration or install any program, I suggest you to work on a virtual machine. I already created one with all the required packages/repos pre-installed, please refer to [[laritOS VM]] page for more info.
