@@ -1,5 +1,3 @@
-# Running the OS on QEMU
-
 laritOS comes with a python [script](https://github.com/lzungri/laritos/blob/master/tools/qemu/launch.py) for launching the OS under QEMU. 
 
 Once your OS is compiled, you can simply run the following command to start the emulation:
