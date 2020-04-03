@@ -1,5 +1,3 @@
-# Downloading the source code
-
 This page describes how to download all the required repositories to work with laritOS
 
 1. **[optional]** Create source folder:
