@@ -15,7 +15,7 @@ Building laritOS generates 3 images, `kernel.img`, `system.img`, and `data.img`.
 ### Why not just a single image?
 
 <p align="center">
-<img src="https://media.giphy.com/media/OYzMbsyjN0pa/giphy.gif" width="200">
+<img src="https://media.giphy.com/media/bCyFabo5oEiU8/giphy.gif" width="200">
 </p>
 
 Organizing the OS into multiple cohesive images allows you to treat them differently based on their functionality, this provides benefits such as:
