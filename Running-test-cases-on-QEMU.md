@@ -1,5 +1,3 @@
-# Running test cases on QEMU
-
 To execute the kernel test cases you need the same `launcher.py` script you use to run the OS under QEMU. This time, though, you'll have to enable the test infrastructure configuration and rebuild the OS.
 
 ## Turning Test cases framework on
