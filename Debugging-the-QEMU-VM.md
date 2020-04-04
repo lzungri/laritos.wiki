@@ -21,6 +21,3 @@ Open a new terminal and run the following command:
 ```
 gdb <your_qemu>/bin/arm-softmmu/qemu-system-arm -ex "target remote :55555" -q
 ```
-<p align="center">
-<img src="https://media.giphy.com/media/lkK7hFTOp1s4g/giphy.gif" width="200">
-</p>
