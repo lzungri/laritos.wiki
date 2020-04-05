@@ -19,14 +19,20 @@ For the lazy ones, you can skip this section by downloading the [[laritOS VM]], 
 1. [[Running the OS on QEMU]]
 1. [[Running test cases on QEMU]]
 
-### Design 
+### Design & Implementation
+1. [[Kernel glossary]]
 1. [[OS architecture]]
 1. [[OS images]]
+1. [[Boot sequence]]
+1. [[Kernel initialization process]]
 1. [[Kernel memory layout]]
+1. [[Context switch]]
+1. [[System calls]]
+1. [[Synchronization mechanisms]]
+1. [[File system]]
 1. [[Testing framework]]
 
 ### Develop
-1. [[Kernel glossary]]
 1. [[Directory structure]]
 1. [[Quick guide to the source code]]
 1. [[Developing drivers]]
