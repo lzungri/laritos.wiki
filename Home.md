@@ -21,6 +21,7 @@ For the lazy ones, you can skip this section by downloading the [[laritOS VM]], 
 
 ### Design & Implementation
 1. [[Kernel glossary]]
+1. [[Build infrastructure]]
 1. [[OS architecture]]
 1. [[OS images]]
 1. [[Boot sequence]]
