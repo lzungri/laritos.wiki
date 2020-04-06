@@ -41,7 +41,7 @@ If everything went well, you should have the three images required to launch the
 |Image|Description|
 |-----|----|
 |`kernel.img`|Contains the kernel, board information, drivers, tests (if test config was enabled), and others|
-|`system.img`|Readonly file system containing resources for the OS such as configuration files, pre-installed binaries and their resources, etc|
+|`system.img`|Readonly file system containing resources for the OS such as configuration files, pre-installed binaries, and their resources, etc|
 |`data.img`|Read/write file system for storing user data. Data saved here will be persistent across reboots|
 
 For more information regarding the images, please refer to [[OS images]].
