@@ -1,6 +1,6 @@
-This page describes how to setup your environment for working with the OS. So far, it has only been tested under `Ubuntu 18.04.04 LTS`, but you can probably establish the same environment on macOS using `xcode`, `brew`, and other tools.
+This page describes how to set up your environment for working with the OS. So far, it has only been tested under `Ubuntu 18.04.04 LTS`, but you can probably establish the same environment on macOS using `xcode`, `brew`, and other tools.
 
-:information_source: If you don't want to change your host configuration or install any program, I suggest you to work on a virtual machine. I already created one with all the required packages/repos pre-installed, please refer to [[laritOS VM]] page for more info.
+:information_source: If you don't want to change your host configuration or install any program, I suggest you work on a virtual machine. I already created one with all the required packages/repos pre-installed, please refer to [[laritOS VM]] page for more info.
 
 
 ## Ubuntu 18.04.04 LTS instructions
@@ -63,7 +63,7 @@ There are multiple ways of installing it:
 
  I recommend the 3rd option for the following reasons:
  1. Since you have the source code, you'll be able to debug not only the OS but also the virtual machine itself. That is a great tool for understanding how particular drivers work (actually, how they are virtualized)
- 1. I have added qemu support for the `pl181` Multimedia Card Interface, so that you can mount it on the OS and have a read+write `/data` partition where you can save your data and keep it persistent across OS launches
+ 1. I have added qemu support for the `pl181` Multimedia Card Interface so that you can mount it on the OS and have a read+write `/data` partition where you can save your data and keep it persistent across OS launches
 
 #### Installing QEMU customized version
 
