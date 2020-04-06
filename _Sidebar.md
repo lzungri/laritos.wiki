@@ -5,7 +5,7 @@
 1. [[Downloading the source code]]
 
 #### Building and running
-1. [[Building the kernel]]
+1. [[Building the OS]]
 1. [[Building userspace applications]]
 1. [[Running the OS on QEMU]]
 1. [[Running test cases on QEMU]]
