@@ -5,7 +5,7 @@ For all these reasons, I've decided to use this builder in laritOS as well. Unfo
 ## Building a project
 
 From a `kbuild` user point of view, there are two mandatory and one optional step you need to follow in order to build a project:
-1. Select a default configuration for you build, for example select the config for compiling a kernel for a Pixel 3 arm64 Android device. The possible configurations are represented as different `defconfig` files.
+1. Select a default configuration for your build, for example, select the config for compiling a kernel for a Pixel 3 arm64 Android device. The possible configurations are represented as different `defconfig` files.
 
    Once you choose the `defconfig`, a new file named `.config` will be created under your output folder containing all the configuration values taken from the given `defconfig` or a default value if not present in your file. This `.config` file is the ultimate configuration to be used by the build
 
