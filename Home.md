@@ -45,3 +45,4 @@ For the lazy ones, you can skip this section by downloading the [[laritOS VM]], 
 1. [[Debugging the kernel]]
 1. [[Debugging the QEMU VM]]
 1. [[Debugging userspace apps]] 
+1. [[Common problems & solutions]]
