@@ -2,7 +2,7 @@ laritOS comes with a builtin logging framework supporting 7 different types of m
 
 The log header is located at [include/log.h](https://github.com/lzungri/laritos/blob/master/include/log.h)
 
-## Log levels
+# Log levels
 
 . | Level| Description
 -|-|-
@@ -14,7 +14,7 @@ The log header is located at [include/log.h](https://github.com/lzungri/laritos/
 :speaking_head: | verbose|Extra information for debugging purposes
 :feelsgood: | insane|Extra Extra information for insane developers. Use with caution, it may freeze the system
 
-## How to use the logging system?
+# How to use the logging system?
 
 Just `#define <log.h>` in your source file and call any logging function, for example:
    ```c
@@ -25,13 +25,17 @@ Just `#define <log.h>` in your source file and call any logging function, for ex
    }
    ```
 
-### Enable/disable logging levels
+# Enable/disable logging levels
 
 To limit the amount of logging coming out from the kernel, some log levels are disabled by default (i.e. debug, verbose, insane).
 
-To (de)increase the log verbosity, run ` CROSS_COMPILE=<your_ccompiler> make menuconfig`, go to `General -> Logging -> Log level` and (un)check the desired levels. Then, rebuild the kernel.
+There are two ways to (de)increase the log verbosity:
+1. On a system basis: Run ` CROSS_COMPILE=<your_ccompiler> make menuconfig`, go to `General -> Logging -> Log level` and (un)check the desired levels
+1. On a per-file basis: If you only want to increase the log level to its maximun on a particular file, add the `#define DEBUG` macro at the beginning of your file
 
-## Log circular buffer
+Then rebuild the kernel.
+
+# Log circular buffer
 
 The logger saves all the information in a in-memory circular buffer, eventually flushing it to every `logger` component registered in the OS. For example, the qemu arm board creates a logger that flushes the information to the Universal Asynchronous Receiver/Transmitter (UART) serial device. For more info on this logger, refer to [qemu arm board info](https://github.com/lzungri/laritos/blob/6d502b5046dbebd15abc456c6ff3db708b5978c0/board/qemu-arm-virt/default.bi#L31)
 
