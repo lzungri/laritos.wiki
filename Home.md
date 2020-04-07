@@ -34,6 +34,7 @@ For the lazy ones, you can skip this section by downloading the [[laritOS VM]], 
 1. [[Testing framework]]
 
 ### Develop
+1. [[Import sources into Eclipse IDE]]
 1. [[Directory structure]]
 1. [[Quick guide to the source code]]
 1. [[Developing drivers]]
