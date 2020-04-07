@@ -1,4 +1,4 @@
-laritOS comes with the [tools/gdb/debug.py](https://github.com/lzungri/laritos/blob/master/tools/gdb/debug.py) utility designed to help with the process of debugging an OS running under QEMU.
+# Debugging the kernel under QEMU
 
 There are two simple steps you need to follow in order to debug your OS:
 1. Launch laritOS in debug mode
@@ -18,6 +18,20 @@ You should immediately see the following message:
 Then, the launcher will wait until the debugger is connected.
 
 ## Launching the debugger
+
+This tutorial only describes the steps for debugging the OS using the `gdb` command line tool and Eclipse CDT IDE but any other gdb remote client could also be used.
+
+### Debugging with Eclipse
+
+In your Eclipse Navigator window:
+1. Expand the `laritos` project then `tools/ide/eclipse`
+1. Right click on `laritos-qemu-remote.launch`, then `Debug as -> laritos-qemu-remote`
+
+That's it
+
+### Debugging with `gdb` :muscle: 
+
+laritOS comes with the [tools/gdb/debug.py](https://github.com/lzungri/laritos/blob/master/tools/gdb/debug.py) utility designed to help with the process of debugging an OS running under QEMU.
 
 Open a new terminal and run the following command:
 ```
