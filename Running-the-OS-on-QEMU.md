@@ -87,39 +87,13 @@ You didn't install the `shell` app into the system image. For instructions on ho
 
 ***
 
-### When I run the launcher qemu fails with "`qemu-system-arm: -drive if=sd,cache=writeback,file=/home/lzungri/dev/src/laritos/tools/qemu/../../bin/data.img,format=raw: machine type does not support if=sd,bus=0,unit=0`"
+### When I run the launcher, qemu fails with "`qemu-system-arm: -drive if=sd,cache=writeback,file=/home/lzungri/dev/src/laritos/tools/qemu/../../bin/data.img,format=raw: machine type does not support if=sd,bus=0,unit=0`"
 
 That means your qemu arm version doesn't provide support for SD cards. I suggest using the customized qemu version with SD support, more info [here](https://github.com/lzungri/laritos/wiki/Setting-up-a-build-environment#installing-qemu-customized-version).
 
-If you don't want to use the custom version, then you can remove the sd card device from the qemu command and the board info, here is the patch:
-```diff
-diff --git a/board/qemu-arm-virt/default.bi b/board/qemu-arm-virt/default.bi
-index 8a67a02..ff97feb 100644
---- a/board/qemu-arm-virt/default.bi
-+++ b/board/qemu-arm-virt/default.bi
-@@ -61,9 +61,6 @@ cfifosched:coop_fifo
- flash0:flash_cfi|baseaddr=0x00000000,sectorsize=262144,nsectors=256,default=y
- flash1:flash_cfi|baseaddr=0x04000000,sectorsize=262144,nsectors=256
- 
--# Multimedia card interface (pl181)
--mci0:pl181|baseaddr=0x09090000
--
- # The system image is the first real filesystem mounted by the OS, thus it must be
- # statically mounted during boot. Once it is done, we could dinamically mount other
- # filesystems by reading from /sys/conf/mount.conf
-diff --git a/tools/qemu/launch.py b/tools/qemu/launch.py
-index 007f44b..aa0dd8b 100755
---- a/tools/qemu/launch.py
-+++ b/tools/qemu/launch.py
-@@ -61,7 +61,6 @@ def main(args):
- {osdebug} -M {machine} -smp {ncpus} -m {ram}M -cpu {cpu} -nographic \
- -drive if=pflash,file={scriptdir}/../../bin/kernel.img,format=raw,readonly \
- -drive if=pflash,file={scriptdir}/../../bin/system.img,format=raw,readonly \
---drive if=sd,cache=writeback,file={scriptdir}/../../bin/data.img,format=raw \
- {qemulog}".format(
-                 arch=args.arch,
-                 machine=args.machine,
-```
+If you already downloaded the customized qemu and you are still getting this error, then the problem may be that you didn't add the qemu path to your `$PATH` environment variable. Run `which qemu-system-arm`, if the path doesn't match your custom qemu path, then fix it by following the steps [here](https://github.com/lzungri/laritos/wiki/Setting-up-a-build-environment#installing-qemu-customized-version).
+
+If you don't want to use the custom qemu version, you will have to choose a board configuration with no sdcard support. To do that, make sure you configure your OS with `CROSS_COMPILE=arm-none-eabi- make qemu_arm_virt_nosd_defconfig` and then rebuild.
 
 :warning: If you do that, the `/data` partition will not be mounted and thus you will not have any rw storage to save your data
 
