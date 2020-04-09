@@ -39,6 +39,7 @@ Flash0|?|?|`.rodata`| Readonly data (constants)
 Flash0|?|?|Module descriptors|Null-terminated array of module descriptors pointers. See [[Kernel glossary]] for info about modules
 Flash0|?|?|Test descriptors|Null-terminated array of test descriptors pointers, i.e. test cases. Only available if `CONFIG_TEST_ENABLED=y`
 Flash0|?|?|Board information|Board specification (similar to the Linux device tree)
+Flash0|0x00100000|0x00400000|`kinfo.img`| 4MB ext2 filesystem containing kernel info such as symbols, version, etc
 RAM|0x40000000|?|`.data`|  Global variables with a pre-defined value that can be changed in runtime. This section will be copied from flash memory into ram (code [here](https://github.com/lzungri/laritos/blob/6d502b5046dbebd15abc456c6ff3db708b5978c0/arch/arm/armv7-a/start.S#L67))
 RAM|?|?|`.bss`|Global variables that are initialized to zero or do not have explicit initialization in source code. This section will be manually allocated (and zeroed) in ram (code [here](https://github.com/lzungri/laritos/blob/6d502b5046dbebd15abc456c6ff3db708b5978c0/arch/arm/armv7-a/start.S#L83))
 RAM|?|CONFIG MEM HEAP SIZE|Kernel heap (including process images)| Area allocated for kernel dynamic memory, e.g. `malloc()`, `calloc()` and friends. IMPORTANT: This area is also used for allocating process images, each process has a `.text`, `.data`, `.got`, `.bss`, heap, and stack sections
