@@ -18,6 +18,7 @@ So far, laritOS only supports the arm32 qemu vm target board, thus we will only 
 
       1. No need to indicate the full path of the `defconfig` file
       1. `CROSS_COMPILE` environment variable: As mentioned in [[Setting up a build environment]] we are building a kernel for an architecture different than the one used by the host, therefore we need a compiler customized for that platform
+      1. If you are not using my custom qemu project from [here](https://github.com/lzungri/laritos/wiki/Setting-up-a-build-environment#installing-qemu-customized-version), you will not have sd card support, thus you must use the `qemu_arm_virt_nosd_defconfig` instead. More info about this [here](https://github.com/lzungri/laritos/wiki/Running-the-OS-on-QEMU#when-i-run-the-launcher-qemu-fails-with-qemu-system-arm--drive-ifsdcachewritebackfilehomelzungridevsrclaritostoolsqemubindataimgformatraw-machine-type-does-not-support-ifsdbus0unit0)
 
 1. Set your own configuration values for the build with:
    ```
